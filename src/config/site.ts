@@ -1,9 +1,11 @@
+
 export const SITE_NAME = "Toolbox";
 
 export const SITE_TAGLINE = "Free Browser-Based Creator & Web Tools";
 
 export const SITE_DOMAIN = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://toolbox.tools"
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  "https://creator-web-toolbox.vercel.app"
 ).replace(/\/$/, "");
 
 export const SITE_DESCRIPTION =
