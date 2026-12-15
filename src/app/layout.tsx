@@ -23,7 +23,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_DOMAIN),
   icons: {
+<<<<<<< HEAD
     icon: "/favicon.png",
+=======
+    icon: "/favicon.svg",
+>>>>>>> 77d1aa7ba08add84f7f0ee6d0bf383b9c16ced1d
   },
   title: {
     default: `${SITE_NAME} — ${SITE_TAGLINE}`,
