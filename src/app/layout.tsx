@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -20,8 +21,17 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+// Google website name structured data
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: SITE_NAME,
+  url: SITE_DOMAIN,
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_DOMAIN),
+  applicationName: SITE_NAME,
   icons: {
     icon: "/favicon.png",
   },
@@ -55,6 +65,12 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full overflow-x-hidden antialiased`}
     >
       <body className="flex min-h-full flex-col overflow-x-hidden bg-white text-[#111111]">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd),
+          }}
+        />
         <Navbar />
         <main className="min-w-0 flex-1">{children}</main>
         <Footer />
