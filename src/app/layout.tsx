@@ -25,8 +25,9 @@ const geistMono = Geist_Mono({
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: SITE_NAME,
-  url: SITE_DOMAIN,
+  name: "Toolbox",
+  alternateName: "Toolbox Creator Tools",
+  url: "https://creator-web-toolbox.vercel.app/",
 };
 
 export const metadata: Metadata = {
